@@ -1,0 +1,9 @@
+{
+  "name": "public-html-receita",
+  "version": "1.0.0",
+  "description": "HTML project",
+  "scripts": {
+    "start": "vercel dev",
+    "build": "echo 'No build needed for static HTML project'"
+  }
+}
